@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>What We Do | Infinity Training and Wellness</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+            <ul class="sidebar" role="menu" aria-label="Mobile Navigation">
+    <li><a href="#" onClick="hideSidebar()" aria-label="Close menu">✕</a></li>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="Meet_Jennifer.html">Meet Jennifer</a></li>
+    <li><a href="what_we_do.html">What We Do</a></li>
+    <li><a href="membership.html">Membership</a></li>
+    <li><a href="contact_us.html">Contact Us</a></li>
+
+    <!-- Mobile Partnerships (simple, reliable accordion) -->
+    <li class="mobile-partnerships">
+      <details>
+        <summary>Partnerships</summary>
+        <a href="https://www.bodyshoplubbock.com/" target="_blank" rel="noopener">BodyShop Lubbock</a>
+      </details>
+    </li>
+
+    <li><button type="button" class="btn btn-danger join-btn" onclick="location.href='membership.html'">Join</button></li>
+  </ul>
+
+  <!-- Desktop / tablet nav -->
+  <ul class="topnav" aria-label="Primary Navigation">
+    <li class="logo">
+      <a href="index.html">
+        <img src="images/Infinity-Logo.webp" alt="Infinity Training and Wellness Logo" class="nav-logo">
+      </a>
+    </li>
+
+    <li class="hideOnMobile"><a href="index.html">Home</a></li>
+    <li class="hideOnMobile"><a href="Meet_Jennifer.html">Meet Jennifer</a></li>
+    <li class="hideOnMobile"><a href="what_we_do.html">What We Do</a></li>
+    <li class="hideOnMobile"><a href="membership.html">Membership</a></li>
+    <li class="hideOnMobile"><a href="contact_us.html">Contact Us</a></li>
+
+    <!-- Desktop Partnerships (hover open) -->
+    <li class="hideOnMobile partnerships-dropdown">
+      <button type="button" class="spcl-button" aria-haspopup="true" aria-expanded="false">
+        Partnerships ▼
+      </button>
+      <div>
+        <a href="https://www.bodyshoplubbock.com/" target="_blank" rel="noopener">BodyShop Lubbock</a>
+      </div>
+    </li>
+
+    <li class="hideOnMobile">
+      <button type="button" class="btn btn-danger join-btn" onclick="location.href='membership.html'">Join</button>
+    </li>
+
+    <li class="menu-button"><a href="#" onClick="showSidebar()" aria-label="Open menu">Menu</a></li>
+  </ul>
+</nav>
+
+
+
+        <script>
+            function showSidebar() {
+                const sidebar = document.querySelector('.sidebar');
+                sidebar.style.display = 'flex'
+            }
+             function hideSidebar() {
+                const sidebar = document.querySelector('.sidebar');
+                sidebar.style.display = 'none'
+            }
+        </script>
+            
+        </header>
+        </div>
+    <div class="services-main-content">
+    <!-- Hero Section -->
+    <div class="services-hero">
+        <div class="services-hero-content">
+            <h1>Infinity Training & Wellness — Services Overview</h1>
+            <p>State-of-the-art training facility with expert professionals dedicated to helping you reach your goals</p>
+        </div>
+    </div>
+
+    <!-- Primary Services Section -->
+    <section class="primary-services-section">
+        <div class="services-container">
+            <div class="primary-services-grid">
+                <!-- Personal Training -->
+                <div class="service-card">
+                    <h3>
+                        <div class="service-icon">💪</div>
+                        Personal Training
+                    </h3>
+                    <p>
+                        IFBB Pro Jen Sedia has been providing personal training for years. In October 2017, she opened Infinity Wellness & Training — a private, state-of-the-art gym designed for one-on-one training. Whether you're experienced or just starting your fitness journey, Jennifer's gym is the place to reach your goals.
+                    </p>
+                    <div class="service-benefits">
+                        <h4>Benefits of Personal Training at Infinity:</h4>
+                        <ul class="benefits-list">
+                            <li>Tailored Approach</li>
+                            <li>Expert Guidance</li>
+                            <li>Motivation and Accountability</li>
+                            <li>Safe & Effective Techniques</li>
+                            <li>Progress Tracking & Adjustments</li>
+                            <li>Variety & Creativity</li>
+                            <li>Nutritional Support</li>
+                            <li>Flexibility & Convenience</li>
+                            <li>Goal-Oriented Mindset</li>
+                            <li>Community & Support</li>
+                        </ul>
+                    </div>
+                    <div class="service-pricing">
+                        <p>Pricing: Varies by individual. <a href="Meet_Jennifer.html">Contact Jennifer Sedia</a> or purchase a consultation.</p>
+                        <em>Spots are very limited. Be ready to work. Results are expected and guaranteed.</em>
+                    </div>
+                </div>
+
+                <!-- Contest Prep -->
+                <div class="service-card">
+                    <h3>
+                        <div class="service-icon">🏆</div>
+                        Contest Prep
+                    </h3>
+                    <p>
+                        Jennifer is a 2-time Miss Olympia Contest competitor (8th in 2010; 10th in 2014). She customizes every prep plan to fit your unique goals — from workouts to posing to peak week.
+                    </p>
+                    <div class="service-benefits">
+                        <h4>What to Expect:</h4>
+                        <ul class="benefits-list">
+                            <li>Competition workout plan</li>
+                            <li>Custom nutrition plan</li>
+                            <li>Body fat measurements</li>
+                            <li>Step-by-step coaching all the way to the stage</li>
+                        </ul>
+                    </div>
+                    <div class="service-pricing">
+                        <p><a href="Meet_Jennifer.html">Check out Jennifer's track record for competition prep success.</a></p>
+                        <em>Pricing varies. Contact Jennifer or purchase a consultation.</em>
+                    </div>
+                </div>
+
+                <!-- Nutrition & Workout Plans -->
+                <div class="service-card">
+                    <h3>
+                        <div class="service-icon">📋</div>
+                        Nutrition & Workout Plans
+                    </h3>
+                    <p>
+                        Jennifer also offers general fitness and health-based coaching for all experience levels.
+                    </p>
+                    <div class="service-benefits">
+                        <h4>What to Expect:</h4>
+                        <ul class="benefits-list">
+                            <li>Custom nutrition plan (for weight loss, muscle gain, lifestyle)</li>
+                            <li>Workout plan aligned with goals</li>
+                            <li>Optional ongoing plan monitoring</li>
+                        </ul>
+                    </div>
+                    <div class="service-pricing">
+                        <em>Consultation fee goes toward training if you proceed.</em>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+        <div class="services-container">
+            <div class="team-section-header">
+                <h2>Meet Our Other Professionals</h2>
+                <p>Infinity is home to some of Lubbock's best health and fitness professionals. Here's who you can train or work with directly:</p>
+            </div>
+
+            <div class="team-grid">
+                <!-- Dr. Divya Abraham -->
+                <div class="team-member-card">
+                    <div class="team-member-header">
+                        <h3>Dr. Divya Abraham, PT, DPT, CSCS</h3>
+                        <div class="team-member-title">Physical Therapist & Fitness Coach</div>
+                        <p style="color: rgba(255,255,255,0.7); font-size: 0.95rem; margin-bottom: 16px;">Located inside Infinity Training & Wellness</p>
+                        <div class="team-member-contact">
+                            <div class="contact-item">
+                                <span class="contact-icon">📞</span>
+                                <span>702-751-9150</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">✉️</span>
+                                <a href="mailto:dabrahamfit@gmail.com">dabrahamfit@gmail.com</a>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">📱</span>
+                                <a href="https://instagram.com/drdivya.dpt" target="_blank">@drdivya.dpt</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-member-description">
+                        <p>Dr. Divya offers evidence-based physiotherapy and coaching for recovery and performance, including:</p>
+                    </div>
+                    <ul class="team-services">
+                        <li>In-person rehab</li>
+                        <li>Virtual rehab</li>
+                        <li>Hybrid rehab</li>
+                        <li>Recovery packages</li>
+                        <li>Dry needling</li>
+                        <li>Cupping</li>
+                        <li>Scraping</li>
+                        <li>Prescribed exercise programming</li>
+                    </ul>
+                    <div class="team-member-note">
+                        <em>Break the injury cycle and train pain-free with expert support.</em>
+                    </div>
+                </div>
+
+                <!-- Maida Zamora -->
+                <div class="team-member-card">
+                    <div class="team-member-header">
+                        <h3>Maida Zamora</h3>
+                        <div class="team-member-title">NFF Pro Athlete | Certified Personal Trainer</div>
+                        <div class="team-member-contact">
+                            <div class="contact-item">
+                                <span class="contact-icon">📞</span>
+                                <span>806-577-3651</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">✉️</span>
+                                <a href="mailto:maidazthomas@hotmail.com">maidazthomas@hotmail.com</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-member-description">
+                        <p>Maida offers tailored fitness coaching and programs focused on transformation and performance, including:</p>
+                    </div>
+                    <ul class="team-services">
+                        <li>Personal training</li>
+                        <li>Workout programs</li>
+                        <li>Weight loss plans</li>
+                        <li>Body fat monitoring</li>
+                        <li>Nutrition guidance</li>
+                    </ul>
+                    <div class="team-member-note">
+                        <em>Train with a champion who knows what it takes to succeed on and off the stage.</em>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Services Section -->
+    <section class="additional-services-section">
+        <div class="services-container">
+            <div class="additional-services-header">
+                <h2>Other Services & Products</h2>
+            </div>
+
+            <div class="additional-services-grid">
+                <div class="additional-service-card">
+                    <h3>Nutrition & Sports Supplements</h3>
+                    <p>High-quality supplements to support your fitness journey and performance goals.</p>
+                </div>
+
+                <div class="additional-service-card">
+                    <h3>Body Fat Analysis</h3>
+                    <p>Professional body composition testing, typically included with coaching services.</p>
+                </div>
+
+                <div class="additional-service-card">
+                    <h3>Private Posing Coaching</h3>
+                    <p>One-on-one posing instruction for competition preparation and stage presence.</p>
+                </div>
+
+                <div class="additional-service-card">
+                    <h3>Gua Sha Treatments</h3>
+                    <p>Traditional healing treatments with Audra Nieman<br><strong>📞 (806) 786-3703 to book</strong></p>
+                </div>
+            </div>
+
+            <div class="massage-service">
+                <h3>Massage Therapy by Appointment</h3>
+                <p>We also offer massage therapy services. Contact the gym directly for more information or to book an appointment.</p>
+            </div>
+        </div>
+    </section>
+</div>
+
+
+<footer style="text-align: center; margin-top: 40px; padding: 20px 0;">
+  <p>&copy; 2025 Infinity Training & Wellness</p>
+  <p>
+    3520 Woodrow Road, Suite #100<br>
+    Lubbock, Texas 79423
+  </p>
+  <p>
+    <a href="tel:8068632200">(806) 863-2200</a> | 
+    <a href="mailto:infinitytrainingwellness@gmail.com">Email Us</a>
+  </p>
+  <p>
+    <a href="https://www.instagram.com/infinity_training_and_wellness/" target="_blank">Instagram</a>
+    | <a href="https://www.facebook.com/people/Infinity-Training-Wellness/100027689875236/" target="_blank">Facebook</a>
+  </p>
+  <div style="margin-top: 15px;">
+    <button onclick="location.href='membership.html'" style="margin: 0 10px; padding: 8px 18px; font-size: 1em;">Join Now</button>
+    <button onclick="location.href='contact_us.html'" style="margin: 0 10px; padding: 8px 18px; font-size: 1em;">Contact Us</button>
+  </div>
+</footer>
+</body>
+</html>

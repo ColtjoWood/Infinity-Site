@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Trainer. Owner. IFBB Pro. | Infinity Training and Wellness</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+   <nav>
+            <ul class="sidebar" role="menu" aria-label="Mobile Navigation">
+    <li><a href="#" onClick="hideSidebar()" aria-label="Close menu">✕</a></li>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="Meet_Jennifer.html">Meet Jennifer</a></li>
+    <li><a href="what_we_do.html">What We Do</a></li>
+    <li><a href="membership.html">Membership</a></li>
+    <li><a href="contact_us.html">Contact Us</a></li>
+
+    <!-- Mobile Partnerships (simple, reliable accordion) -->
+    <li class="mobile-partnerships">
+      <details>
+        <summary>Partnerships</summary>
+        <a href="https://www.bodyshoplubbock.com/" target="_blank" rel="noopener">BodyShop Lubbock</a>
+      </details>
+    </li>
+
+    <li><button type="button" class="btn btn-danger join-btn" onclick="location.href='membership.html'">Join</button></li>
+  </ul>
+
+  <!-- Desktop / tablet nav -->
+  <ul class="topnav" aria-label="Primary Navigation">
+    <li class="logo">
+      <a href="index.html">
+        <img src="images/Infinity-Logo.webp" alt="Infinity Training and Wellness Logo" class="nav-logo">
+      </a>
+    </li>
+
+    <li class="hideOnMobile"><a href="index.html">Home</a></li>
+    <li class="hideOnMobile"><a href="Meet_Jennifer.html">Meet Jennifer</a></li>
+    <li class="hideOnMobile"><a href="what_we_do.html">What We Do</a></li>
+    <li class="hideOnMobile"><a href="membership.html">Membership</a></li>
+    <li class="hideOnMobile"><a href="contact_us.html">Contact Us</a></li>
+
+    <!-- Desktop Partnerships (hover open) -->
+    <li class="hideOnMobile partnerships-dropdown">
+      <button type="button" class="spcl-button" aria-haspopup="true" aria-expanded="false">
+        Partnerships ▼
+      </button>
+      <div>
+        <a href="https://www.bodyshoplubbock.com/" target="_blank" rel="noopener">BodyShop Lubbock</a>
+      </div>
+    </li>
+
+    <li class="hideOnMobile">
+      <button type="button" class="btn btn-danger join-btn" onclick="location.href='membership.html'">Join</button>
+    </li>
+
+    <li class="menu-button"><a href="#" onClick="showSidebar()" aria-label="Open menu">Menu</a></li>
+  </ul>
+</nav>
+
+
+
+        <script>
+            function showSidebar() {
+                const sidebar = document.querySelector('.sidebar');
+                sidebar.style.display = 'flex'
+            }
+             function hideSidebar() {
+                const sidebar = document.querySelector('.sidebar');
+                sidebar.style.display = 'none'
+            }
+        </script>
+            
+        </header>
+        </div>
+
+    <div class="jennifer-main-content">
+    <!-- Hero Section -->
+    <div class="jennifer-hero">
+        <div class="jennifer-hero-content">
+            <div class="jennifer-hero-text">
+                <h1>Trainer. Owner. IFBB Pro.</h1>
+                <h2>Jennifer Sedia IFBB Pro and Owner / Manager</h2>
+                <div class="hero-divider"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Jennifer Section -->
+    <section class="jennifer-about-section">
+        <div class="jennifer-container">
+            <div class="jennifer-about-grid">
+                <div class="jennifer-photo-card">
+                    <div class="jennifer-photo-wrapper">
+                        <img src="images/jennifer_sedia.jpg" alt="Jennifer Sedia IFBB Pro" class="jennifer-photo">
+                        <div class="jennifer-social">
+                            <a href="https://instagram.com/ifbbjennsedia" target="_blank" class="jennifer-instagram-link">
+                                @ifbbjennsedia
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="jennifer-about-content">
+                    <div class="jennifer-about-card">
+                        <h3>About Jennifer</h3>
+                        <div class="jennifer-about-text">
+                            <p>
+                                <strong>IFBB Pro Jennifer Sedia</strong> has over 20 years of experience as a Personal Trainer with extensive knowledge in multiple training techniques. <em>Be it weight loss and toning, strength and size development, or athletic enhancement</em>, Jennifer has the knowledge and experience to help you get where you need to go. Jennifer's background includes strength training, as well as competitive bodybuilding.
+                            </p>
+                            <p>
+                                Many beginners come to Jennifer for weight loss, strength training and toning, while some experienced clients come for more advanced training programs. Her clients range in age from teenagers through senior citizens—men and women. Whatever the client's interest, Jennifer is skilled at developing a workout program customized to meet individual needs and goals.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section class="jennifer-gallery-section">
+        <div class="jennifer-container">
+            <div class="jennifer-gallery-header">
+                <h3>Gallery</h3>
+                <p class="gallery-subtitle">Training, competitions, and behind the scenes</p>
+            </div>
+
+            <div class="jennifer-gallery">
+                <!-- Main photo - replace with actual Jennifer photos -->
+                <div class="gallery-item">
+                    <img src="images/jennifer_training_1.jpg" alt="Jennifer Training" onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'>Add Jennifer Training Photo<br><small>jennifer_training_1.jpg</small></div>'">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">Training Session</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/jennifer_competition_1.jpg" alt="Jennifer Competition Pose" onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'>Add Competition Photo<br><small>jennifer_competition_1.jpg</small></div>'">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">Competition Ready</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/jennifer_coaching_1.jpg" alt="Jennifer Coaching Client" onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'>Add Coaching Photo<br><small>jennifer_coaching_1.jpg</small></div>'">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">Personal Training</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/jennifer_trophy_1.jpg" alt="Jennifer with Trophy" onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'>Add Trophy Photo<br><small>jennifer_trophy_1.jpg</small></div>'">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">Victory Moment</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/jennifer_gym_1.jpg" alt="Jennifer at Infinity Training" onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'>Add Gym Photo<br><small>jennifer_gym_1.jpg</small></div>'">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">At Infinity Training</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/jennifer_backstage_1.jpg" alt="Jennifer Backstage" onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'>Add Backstage Photo<br><small>jennifer_backstage_1.jpg</small></div>'">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">Behind the Scenes</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="jennifer-achievements-section">
+        <div class="jennifer-container">
+            <div class="jennifer-achievements-header">
+                <h3>Competition Achievements</h3>
+                <p class="achievements-subtitle">A legacy of excellence in competitive bodybuilding</p>
+            </div>
+
+            <div class="jennifer-achievements-grid">
+                <div class="achievement-card featured-achievement">
+                    <div class="achievement-year">2007</div>
+                    <div class="achievement-title">USA National Bodybuilding Championship</div>
+                    <div class="achievement-place">1st Place</div>
+                    <div class="achievement-badge">IFBB Pro Card Earned</div>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-year">2014</div>
+                    <div class="achievement-title">Ms Olympia</div>
+                    <div class="achievement-place">8th Place in the World</div>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-year">2008</div>
+                    <div class="achievement-title">Europa Supershow</div>
+                    <div class="achievement-place">1st Place</div>
+                    <div class="achievement-note">Qualified for Ms. Olympia</div>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-year">2014</div>
+                    <div class="achievement-title">IFBB PBW Tampa Pro</div>
+                    <div class="achievement-place">2nd Place</div>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-year">2004</div>
+                    <div class="achievement-title">West Texas NPC Bodybuilding Championship</div>
+                    <div class="achievement-place">1st Place</div>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-year">2008</div>
+                    <div class="achievement-title">Ms. Olympia</div>
+                    <div class="achievement-place">10th Place</div>
+                </div>
+            </div>
+
+            <!-- Complete Achievement List -->
+            <div class="complete-achievements">
+                <h4>Complete Competition History</h4>
+                <div class="achievements-timeline">
+                    <div class="timeline-item">
+                        <span class="timeline-year">2004</span>
+                        <span class="timeline-event">West Texas NPC Bodybuilding Championship – 1st Place</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-year">2005</span>
+                        <span class="timeline-event">Lone Star Classic NPC Bodybuilding Championship – 2nd Place</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-year">2006</span>
+                        <span class="timeline-event">USA National Bodybuilding Championship – 4th Place</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-year">2006</span>
+                        <span class="timeline-event">Nationals NPC Bodybuilding – 4th Place</span>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <span class="timeline-year">2007</span>
+                        <span class="timeline-event">USA National Bodybuilding Championship – 1st Place (IFBB Pro Card Earned)</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-year">2008</span>
+                        <span class="timeline-event">Europa Supershow – 1st Place (Qualified for Ms. Olympia)</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-year">2008</span>
+                        <span class="timeline-event">Ms. Olympia – 10th Place</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-year">2008</span>
+                        <span class="timeline-event">New York Pro – 9th Place</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-year">2009</span>
+                        <span class="timeline-event">IFBB Atlantic City Bodybuilding, Fitness & Figure Championships – 8th Place</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-year">2010</span>
+                        <span class="timeline-event">IFBB Pro Bodybuilding Weekly Championships – 12th Place</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-year">2011</span>
+                        <span class="timeline-event">IFBB Europa Battle of Champions – 8th Place</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-year">2011</span>
+                        <span class="timeline-event">IFBB Pro Bodybuilding Weekly Championships – 17th Place</span>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <span class="timeline-year">2014</span>
+                        <span class="timeline-event">Ms Olympia – 8th Place in the World</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-year">2014</span>
+                        <span class="timeline-event">IFBB PBW Tampa Pro – 2nd Place</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<footer style="text-align: center; margin-top: 40px; padding: 20px 0;">
+  <p>&copy; 2025 Infinity Training & Wellness</p>
+  <p>
+    3520 Woodrow Road, Suite #100<br>
+    Lubbock, Texas 79423
+  </p>
+  <p>
+    <a href="tel:8068632200">(806) 863-2200</a> | 
+    <a href="mailto:infinitytrainingwellness@gmail.com">Email Us</a>
+  </p>
+  <p>
+    <a href="https://www.instagram.com/infinity_training_and_wellness/" target="_blank">Instagram</a>
+    | <a href="https://www.facebook.com/people/Infinity-Training-Wellness/100027689875236/" target="_blank">Facebook</a>
+  </p>
+  <div style="margin-top: 15px;">
+    <button onclick="location.href='membership.html'" style="margin: 0 10px; padding: 8px 18px; font-size: 1em;">Join Now</button>
+    <button onclick="location.href='contact_us.html'" style="margin: 0 10px; padding: 8px 18px; font-size: 1em;">Contact Us</button>
+  </div>
+</footer>
+</body>
+</html>

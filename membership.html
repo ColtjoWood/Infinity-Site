@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Membership Options | Infinity Training and Wellness</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+     <nav>
+            <ul class="sidebar" role="menu" aria-label="Mobile Navigation">
+    <li><a href="#" onClick="hideSidebar()" aria-label="Close menu">✕</a></li>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="Meet_Jennifer.html">Meet Jennifer</a></li>
+    <li><a href="what_we_do.html">What We Do</a></li>
+    <li><a href="membership.html">Membership</a></li>
+    <li><a href="contact_us.html">Contact Us</a></li>
+
+    <!-- Mobile Partnerships (simple, reliable accordion) -->
+    <li class="mobile-partnerships">
+      <details>
+        <summary>Partnerships</summary>
+        <a href="https://www.bodyshoplubbock.com/" target="_blank" rel="noopener">BodyShop Lubbock</a>
+      </details>
+    </li>
+
+    <li><button type="button" class="btn btn-danger join-btn" onclick="location.href='membership.html'">Join</button></li>
+  </ul>
+
+  <!-- Desktop / tablet nav -->
+  <ul class="topnav" aria-label="Primary Navigation">
+    <li class="logo">
+      <a href="index.html">
+        <img src="images/Infinity-Logo.webp" alt="Infinity Training and Wellness Logo" class="nav-logo">
+      </a>
+    </li>
+
+    <li class="hideOnMobile"><a href="index.html">Home</a></li>
+    <li class="hideOnMobile"><a href="Meet_Jennifer.html">Meet Jennifer</a></li>
+    <li class="hideOnMobile"><a href="what_we_do.html">What We Do</a></li>
+    <li class="hideOnMobile"><a href="membership.html">Membership</a></li>
+    <li class="hideOnMobile"><a href="contact_us.html">Contact Us</a></li>
+
+    <!-- Desktop Partnerships (hover open) -->
+    <li class="hideOnMobile partnerships-dropdown">
+      <button type="button" class="spcl-button" aria-haspopup="true" aria-expanded="false">
+        Partnerships ▼
+      </button>
+      <div>
+        <a href="https://www.bodyshoplubbock.com/" target="_blank" rel="noopener">BodyShop Lubbock</a>
+      </div>
+    </li>
+
+    <li class="hideOnMobile">
+      <button type="button" class="btn btn-danger join-btn" onclick="location.href='membership.html'">Join</button>
+    </li>
+
+    <li class="menu-button"><a href="#" onClick="showSidebar()" aria-label="Open menu">Menu</a></li>
+  </ul>
+</nav>
+
+
+
+        <script>
+            function showSidebar() {
+                const sidebar = document.querySelector('.sidebar');
+                sidebar.style.display = 'flex'
+            }
+             function hideSidebar() {
+                const sidebar = document.querySelector('.sidebar');
+                sidebar.style.display = 'none'
+            }
+        </script>
+            
+        </header>
+        </div>
+
+    <!-- Replace everything between the closing </nav> tag and the opening <footer> tag with this: -->
+
+<div class="main-content">
+    <div class="page-header">
+        <h1>Infinity Training Membership Gym Options</h1>
+        <p><small>(Plans do not include sales tax)</small></p>
+    </div>
+
+    <!-- Month-to-Month Plans -->
+    <div class="membership-section">
+        <div class="section-header">
+            <h2>Month-to-Month Plans</h2>
+            <div class="subtitle">Flexible membership options</div>
+        </div>
+        
+        <div class="membership-grid">
+            <div class="membership-card">
+                <h3>Single</h3>
+                <div class="price-container">
+                    <div class="price">$69.99</div>
+                    <div class="price-period">month</div>
+                </div>
+                <div class="features">
+                    <div>$39.99 60 Day Enhancement Fee</div>
+                    <div>$20.00 Enrollment Fee</div>
+                </div>
+                <button class="enroll-btn">Enroll</button>
+            </div>
+
+            <div class="membership-card">
+                <h3>Couple</h3>
+                <div class="price-container">
+                    <div class="price">$139.98</div>
+                    <div class="price-period">month</div>
+                </div>
+                <div class="features">
+                    <div>$39.99 60 Day Enhancement Fee</div>
+                    <div>$20.00 Enrollment Fee</div>
+                </div>
+                <button class="enroll-btn">Enroll</button>
+            </div>
+
+            <div class="membership-card">
+                <h3>Additional Member</h3>
+                <div class="price-container">
+                    <div class="price">$69.99</div>
+                    <div class="price-period">month</div>
+                </div>
+                <div class="features">
+                    <div>$39.99 60 Day Enhancement Fee</div>
+                    <div>$20.00 Enrollment Fee</div>
+                </div>
+                <button class="enroll-btn">Enroll</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 12-Month Draft Plans -->
+    <div class="membership-section">
+        <div class="section-header">
+            <h2>12-Month Draft Plans</h2>
+            <div class="subtitle">(Plans do not include sales tax)</div>
+        </div>
+        
+        <div class="membership-grid">
+            <div class="membership-card">
+                <h3>Single<br><span class="discount">10% Senior Discount</span></h3>
+                <div class="price-container">
+                    <div class="price">$59.99</div>
+                    <div class="price-period">month</div>
+                </div>
+                <div class="features">
+                    <div>$20.00 Enrollment Fee</div>
+                </div>
+                <button class="enroll-btn">Enroll</button>
+            </div>
+
+            <div class="membership-card featured">
+                <h3>Couple</h3>
+                <div class="price-container">
+                    <div class="price">$89.99</div>
+                    <div class="price-period">month</div>
+                </div>
+                <div class="features">
+                    <div>$20.00 Enrollment Fee</div>
+                </div>
+                <button class="enroll-btn">Enroll</button>
+            </div>
+
+            <div class="membership-card">
+                <h3>Additional Member</h3>
+                <div class="price-container">
+                    <div class="price">$30.00</div>
+                    <div class="price-period">month</div>
+                </div>
+                <div class="features">
+                    <div>$20.00 Enrollment Fee</div>
+                </div>
+                <button class="enroll-btn">Enroll</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Annual (Paid-In-Full) Plans -->
+    <div class="membership-section">
+        <div class="section-header">
+            <h2>Annual (Paid-In-Full) Plans</h2>
+            <div class="subtitle">(Plans do not include sales tax)</div>
+        </div>
+        
+        <div class="membership-grid">
+            <div class="membership-card">
+                <h3>Single</h3>
+                <div class="price-container">
+                    <div class="price">$599.99</div>
+                    <div class="price-period">year</div>
+                </div>
+                <div class="features">
+                    <div>No Fees</div>
+                </div>
+                <button class="enroll-btn">Enroll</button>
+            </div>
+
+            <div class="membership-card">
+                <h3>Couple</h3>
+                <div class="price-container">
+                    <div class="price">$899.99</div>
+                    <div class="price-period">year</div>
+                </div>
+                <div class="features">
+                    <div>No Fees</div>
+                </div>
+                <button class="enroll-btn">Enroll</button>
+            </div>
+
+            <div class="membership-card">
+                <h3>Additional Member</h3>
+                <div class="price-container">
+                    <div class="price">$300.00</div>
+                    <div class="price-period">year</div>
+                </div>
+                <div class="features">
+                    <div>No Fees</div>
+                </div>
+                <button class="enroll-btn">Enroll</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Day Pass -->
+    <div class="membership-section">
+        <div class="section-header">
+            <h2>Day Pass</h2>
+        </div>
+        
+        <div class="day-pass">
+            <h3>Day Pass</h3>
+            <ul class="day-pass-features">
+                <li>$10</li>
+                <li>1 member</li>
+                <li>Use of facility for 1 business day</li>
+                <li>Full access to all amenities</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="additional-info">
+        <p>Memberships and passes are available for in-person purchases.<br>
+        We impose a merchant processing fee of 3% to all credit card transactions.</p>
+    </div>
+</div>
+
+    <p style="margin-top: 40px; text-align: center;">
+        Memberships and passes are available for in-person purchases.<br>
+        We impose a merchant processing fee of 3% to all credit card transactions.
+    </p>
+
+  <hr>
+
+<footer style="text-align: center; margin-top: 40px; padding: 20px 0;">
+  <p>&copy; 2025 Infinity Training & Wellness</p>
+  <p>
+    3520 Woodrow Road, Suite #100<br>
+    Lubbock, Texas 79423
+  </p>
+  <p>
+    <a href="tel:8068632200">(806) 863-2200</a> | 
+    <a href="mailto:infinitytrainingwellness@gmail.com">Email Us</a>
+  </p>
+  <p>
+    <a href="https://www.instagram.com/infinity_training_and_wellness/" target="_blank">Instagram</a>
+    | <a href="https://www.facebook.com/people/Infinity-Training-Wellness/100027689875236/" target="_blank">Facebook</a>
+  </p>
+  <div style="margin-top: 15px;">
+    <button onclick="location.href='membership.html'" style="margin: 0 10px; padding: 8px 18px; font-size: 1em;">Join Now</button>
+    <button onclick="location.href='contact_us.html'" style="margin: 0 10px; padding: 8px 18px; font-size: 1em;">Contact Us</button>
+  </div>
+</footer>
+</body>
+</html>

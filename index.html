@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Infinity Training and Wellness</title>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="styles.css">
+        <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+
+    </head>
+    <body>
+    <nav>
+  <!-- Mobile sidebar -->
+  <ul class="sidebar" role="menu" aria-label="Mobile Navigation">
+    <li><a href="#" onClick="hideSidebar()" aria-label="Close menu">✕</a></li>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="Meet_Jennifer.html">Meet Jennifer</a></li>
+    <li><a href="what_we_do.html">What We Do</a></li>
+    <li><a href="membership.html">Membership</a></li>
+    <li><a href="contact_us.html">Contact Us</a></li>
+
+    <!-- Mobile Partnerships (simple, reliable accordion) -->
+    <li class="mobile-partnerships">
+      <details>
+        <summary>Partnerships</summary>
+        <a href="https://www.bodyshoplubbock.com/" target="_blank" rel="noopener">BodyShop Lubbock</a>
+      </details>
+    </li>
+
+    <li><button type="button" class="btn btn-danger join-btn" onclick="location.href='membership.html'">Join</button></li>
+  </ul>
+
+  <!-- Desktop / tablet nav -->
+  <ul class="topnav" aria-label="Primary Navigation">
+    <li class="logo">
+      <a href="index.html">
+        <img src="images/Infinity-Logo.webp" alt="Infinity Training and Wellness Logo" class="nav-logo">
+      </a>
+    </li>
+
+    <li class="hideOnMobile"><a href="index.html">Home</a></li>
+    <li class="hideOnMobile"><a href="Meet_Jennifer.html">Meet Jennifer</a></li>
+    <li class="hideOnMobile"><a href="what_we_do.html">What We Do</a></li>
+    <li class="hideOnMobile"><a href="membership.html">Membership</a></li>
+    <li class="hideOnMobile"><a href="contact_us.html">Contact Us</a></li>
+
+    <!-- Desktop Partnerships (hover open) -->
+    <li class="hideOnMobile partnerships-dropdown">
+      <button type="button" class="spcl-button" aria-haspopup="true" aria-expanded="false">
+        Partnerships ▼
+      </button>
+      <div>
+        <a href="https://www.bodyshoplubbock.com/" target="_blank" rel="noopener">BodyShop Lubbock</a>
+      </div>
+    </li>
+
+    <li class="hideOnMobile">
+      <button type="button" class="btn btn-danger join-btn" onclick="location.href='membership.html'">Join</button>
+    </li>
+
+    <li class="menu-button"><a href="#" onClick="showSidebar()" aria-label="Open menu">Menu</a></li>
+  </ul>
+</nav>
+
+
+
+        <script>
+            function showSidebar() {
+                const sidebar = document.querySelector('.sidebar');
+                sidebar.style.display = 'flex'
+            }
+             function hideSidebar() {
+                const sidebar = document.querySelector('.sidebar');
+                sidebar.style.display = 'none'
+            }
+        </script>
+            
+        </header>
+        </div>
+        
+        
+
+    <div class="sectionOne">
+      <div class="bol-winner">
+            <img src="images/bestoflbk.webp" alt="Best of Lubbock Winner" class="best-of-luck-winner"> 
+      </div>
+         <div class="text-box-one">
+          <h1>Lubbock's <span class="highlight">Premier</span> 24/7 Fitness Destination</h1>
+          <p>Transform your body and mind with expert coaching, personalized training plans, and state-of-the-art equipment in our award-winning fitness center.</p>
+            <div class="hero-cta-buttons">
+              <a href="membership.html" class="hero-btn-primary">Start Your Journey</a>
+              <a href="#sectionTwo" class="hero-btn-secondary">Learn More</a>
+             </div>
+          </div>
+        <div class="scroll-indicator">
+          <div class="scroll-arrow"></div>
+        </div>
+    </div>
+
+    <div class="sectionTwo" id="sectionTwo">
+      <h2>Ready to Start Your Fitness Journey?</h2>
+      <p>Join Infinity Training and Wellness today and take the first step toward a healthier, stronger you.</p>
+      
+      <div class="membership-cards-container">
+        <div class="border-wrapper">
+          <div class="membership-card">
+            <h3>Month-to-Month</h3>
+            <div class="card-content">
+              <p>No long-term contract.</p>
+              <p>Cancel anytime with 30-day notice.</p>
+              <p>Flexible membership option.</p>
+            </div>
+            <button onclick="location.href='membership.html'">Learn More</button>
+          </div>
+        </div>
+
+        <div class="border-wrapper">
+          <div class="membership-card">
+            <h3>12 Month Draft</h3>
+            <div class="card-content">
+              <p>Best value for commitment.</p>
+              <p>12-month contract, automatic draft.</p>
+              <p>Great for those ready to commit.</p>
+            </div>
+            <button onclick="location.href='membership.html'">Learn More</button>
+          </div>
+        </div>
+
+        <div class="border-wrapper">
+          <div class="membership-card">
+            <h3>Paid In Full</h3>
+            <div class="card-content">
+              <p>Pay for the year and save.</p>
+              <p>Most cost effective.</p>
+              <p>Hassle-free annual plan.</p>
+            </div>
+            <button onclick="location.href='membership.html'">Learn More</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sectionThree">     
+      <h2>Check out our gym!</h2>
+      <p>State-of-the-art equipment and pristine facilities designed for your success</p>
+      
+      <div class="gym-gallery">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cardio Equipment">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <h4>Cardio Zone</h4>
+              <p>Latest treadmills, ellipticals, and bikes</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Free Weights Area">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <h4>Free Weights</h4>
+              <p>Complete selection of dumbbells and barbells</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Machine Area">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <h4>Strength Machines</h4>
+              <p>Professional-grade resistance equipment</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Functional Training">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <h4>Functional Training</h4>
+              <p>Cable systems and functional movement tools</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Group Training Area">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <h4>Training Space</h4>
+              <p>Open area for personal training sessions</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Locker Rooms">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <h4>Locker Rooms</h4>
+              <p>Clean, spacious changing facilities</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mission-section">
+      <div class="mission-container">
+        <h2>Our Mission</h2>
+        <div class="mission-content">
+          <!-- Left Image -->
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=350&q=80" alt="Gym training left" class="mission-image">
+          
+          <!-- Center Mission Text -->
+          <div class="mission-text">
+            <div class="mission-label">OUR MISSION</div>
+            <h3>Why Infinity Works</h3>
+            <p>
+              We are here to help you change your life in every aspect. Our 24/7 Fitness Gym features state-of-the-art equipment in a spotless environment.
+            </p>
+            <p>
+              We can also provide a tailored approach. Unparalleled, state-of-the-art equipment is complemented by our personal trainers at Infinity Training Lubbock.
+            </p>
+            <p>
+              We can create customized workout plans designed specifically around your individual goals, fitness levels, and any medical considerations. This personal touch ensures that the exercises you perform are effective for your specific needs.
+            </p>
+            <a href="what_we_do.html" class="mission-btn">Learn More</a>
+          </div>
+          
+          <!-- Right Image -->
+          <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=350&q=80" alt="Gym training right" class="mission-image">
+        </div>
+      </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <div class="testimonials-section">
+      <div class="testimonials-container">
+        <h2>What Our Members Say</h2>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-rating">★★★★★</div>
+            <p class="testimonial-text">
+              "Dear Jennifer, I am writing to express my deepest gratitude for your exceptional coaching and guidance throughout my bodybuilding journey. Your expertise, dedication, and unwavering support have played a crucial role in shaping me into the athlete I am today, and for that, I am truly grateful. From the moment I started training under your tutelage, it was evident that you possess an immense passion for bodybuilding. You lead by example on a daily basis. Your comprehensive knowledge of training techniques, nutrition, and competition preparation has been invaluable in helping me achieve my goals. Your unwavering dedication, expertise, and genuine care for my growth have made an indelible impact on my life. From your instruction to "eat your protein and drink your water" to "put God first", you made a positive difference all the way around. I am truly blessed to have had the privilege of being your student, and I will carry the lessons I have learned from you throughout my journey, both on and off the stage."
+            </p>
+            <div class="testimonial-author">Tami</div>
+            <div class="testimonial-location">Lubbock, TX</div>
+          </div>
+          
+          <div class="testimonial-card">
+            <div class="testimonial-rating">★★★★★</div>
+            <p class="testimonial-text">
+              "I have battled with weight gain and weight loss all of my adult life. I had tried numerous diets and weight loss plans with little lasting success. Then my friend introduced me to Jennifer and my outcomes changed! I am no longer fighting a losing battle. Through the nutrition plan and workout routines she designed I have managed to reach beyond my original goals! I have more energy and feel healthier than I have ever been! Since I began my fitness journey I have lost almost 20 pounds and dropped three pant sizes! Jennifer's knowledge, experience and encouragement made the difference between fighting the same pounds over and over and breaking into new levels of fitness I didn't realize I could accomplish. My focus changed from merely grasping at weight loss to adopting a healthy lifestyle that will make me stronger for life. I can say with all certainty working with Jennifer is one of the best decisions I have ever made for my health. If you are considering whether or not to take the plunge, do it! You will not be disappointed."
+            </p>
+            <div class="testimonial-author">McKelvey S., 2018</div>
+            <div class="testimonial-location">Lubbock, TX</div>
+          </div>
+          
+          <div class="testimonial-card">
+            <div class="testimonial-rating">★★★★★</div>
+            <p class="testimonial-text">
+              I've been attending Infinity for six months now, and I can confidently say it has been a transformative experience. My personal trainer has helped me push past plateaus and stay consistent, with a plan tailored specifically to my goals and experience level. The one-on-one guidance has been incredibly motivating, and I appreciate the flexibility of working directly with someone who understands my pace and needs. I've made more progress in these past few months than I ever did on my own. What I also love about Infinity is the atmosphere — it's clean, welcoming, and filled with people who are serious about growth. The community vibe and the energy in the gym make it a place I genuinely look forward to coming to.
+            </p>
+            <div class="testimonial-author">MAXIME G.</div>
+            <div class="testimonial-location">Lubbock, TX</div>
+          </div>
+        </div>
+      </div>
+    </div>
+   
+        <footer style="text-align: center; margin-top: 40px; padding: 20px 0;">
+            <p>&copy; 2025 Infinity Training & Wellness</p>
+            <p>
+                3520 Woodrow Road, Suite #100<br>
+                Lubbock, Texas 79423
+            </p>
+            <p>
+                <a href="tel:8068632200">(806) 863-2200</a> | 
+                <a href="mailto:infinitytrainingwellness@gmail.com">Email Us</a>
+            </p>
+            <p>
+                <a href="https://www.instagram.com/infinity_training_and_wellness/" target="_blank">Instagram</a>
+                | <a href="https://www.facebook.com/people/Infinity-Training-Wellness/100027689875236/" target="_blank">Facebook</a>
+            </p>
+            <div style="margin-top: 15px;">
+                <button onclick="location.href='membership.html'" style="margin: 0 10px; padding: 8px 18px; font-size: 1em;">Join Now</button>
+                <button onclick="location.href='contact_us.html'" style="margin: 0 10px; padding: 8px 18px; font-size: 1em;">Contact Us</button>
+            </div>
+        </footer>
+            <script src="js/bootstrap.bundle.min.js"></script>
+            <script src="script.js"></script>
+    </body>
+</html>
