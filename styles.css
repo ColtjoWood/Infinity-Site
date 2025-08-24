@@ -255,6 +255,13 @@ nav a:hover { opacity: .85; }
   text-decoration: none;
   color: #fff;
   border: 1px solid rgba(255,255,255,.25);
+  background-color: #dc262666;
+}
+
+.hero-btn-primary:hover,
+.hero-btn-secondary:hover {
+  box-shadow: 0 6px 15px rgba(220,38,38,0.35);
+  transform: translateY(-5px);
 }
 
 /* ========== Membership Cards (sectionTwo) ========== */
